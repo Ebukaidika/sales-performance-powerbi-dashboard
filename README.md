@@ -6,7 +6,7 @@ An interactive **Power BI** sales analytics project developed during the **TS Ac
 
 ## 📊 Dashboard Preview
 
-![Sales Dashboard](<Retail Sales Dashboard.jpg>)
+![Sales Dashboard](<Retail Sales Dashboard.png>)
 
 ---
 
